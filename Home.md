@@ -1,4 +1,4 @@
-Usage:
+## Usage
 
     WNSPushNotification.exe -type type -channel -content file_path -sid package_sid -secret client_secret
 
@@ -6,7 +6,7 @@ OR
 
     WNSPushNotification.exe params_file_path
 
-***
+## Parameters
 
     -type: wns/toast, wns/badge, wns/tile, wns/raw
     -channel: Client WNS channel uri.
